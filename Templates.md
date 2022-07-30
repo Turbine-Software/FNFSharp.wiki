@@ -8,7 +8,6 @@
     "versionIndex":0,
 
     "dependencies": [
-        { "id":"basegame", "versionIndex":0 }
     ]
 }
 ```
