@@ -1,0 +1,13 @@
+### mod.json
+```json
+{
+    "modID":"yourmodid",
+    "displayName":"Your Mod Name",
+    "author":"yourname",
+    "versionIndex":0,
+
+    "dependencies": [
+        { "id":"basegame", "versionIndex":0 }
+    ]
+}
+```
