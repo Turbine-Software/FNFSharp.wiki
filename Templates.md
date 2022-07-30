@@ -4,6 +4,7 @@
     "modID":"yourmodid",
     "displayName":"Your Mod Name",
     "author":"yourname",
+    "credits":[""],
     "versionIndex":0,
 
     "dependencies": [
